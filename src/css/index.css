@@ -1,0 +1,85 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* 1. Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Design Variables */
+:root {
+  --bg-primary: #080d18;
+  --bg-secondary: #0d1525;
+  --bg-card: #121e32;
+
+  --accent: #00d4ff;
+  --accent-hover: #00b8dc;
+
+  --text-primary: #ffffff;
+  --text-secondary: #a5b1c2;
+
+  --border-color: #26354b;
+
+  --font-primary: 'Inter', sans-serif;
+
+  --container-width: 1200px;
+}
+
+/* 3. HTML and Body */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-primary);
+  line-height: 1.6;
+}
+
+/* 4. Common Elements */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* 5. Common Container */
+.container {
+  width: min(90%, var(--container-width));
+  margin: 0 auto;
+}
+
+/* 6. Text Selection */
+::selection {
+  background: var(--accent);
+  color: var(--bg-primary);
+}
+
+/* Smooth Page Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Better Text Rendering */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

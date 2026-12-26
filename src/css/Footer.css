@@ -1,0 +1,270 @@
+
+/* =====================================
+   FOOTER SECTION
+===================================== */
+
+.footer-section {
+  position: relative;
+  padding: 75px 0 22px;
+  background: #060a13;
+  border-top: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+/* =====================================
+   FOOTER CONTAINER
+===================================== */
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 60px;
+  padding-bottom: 50px;
+}
+
+/* =====================================
+   BRANDING & LOGO
+===================================== */
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.footer-logo img {
+  width: 150px;
+  height: 65px;
+  object-fit: contain;
+  display: block;
+}
+
+.footer-logo:hover {
+  transform: translateY(-3px);
+}
+
+.footer-brand p {
+  max-width: 340px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.9;
+  margin-top: 18px;
+}
+
+/* =====================================
+   SOCIAL LINKS
+===================================== */
+
+.footer-socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.footer-socials a {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: #060a13;
+  background: var(--accent);
+  border-color: var(--accent);
+  transform: translateY(-5px);
+}
+
+/* =====================================
+   FOOTER LINKS
+===================================== */
+
+.footer-links,
+.footer-connect {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.footer-links h3,
+.footer-connect h3 {
+  color: var(--text-primary);
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.footer-links a,
+.footer-connect a {
+  color: var(--text-secondary);
+  font-size: 13px;
+  text-decoration: none;
+
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-connect a:hover {
+  color: var(--accent);
+  transform: translateX(5px);
+}
+
+.footer-connect p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 3px;
+}
+
+.footer-connect a span {
+  color: var(--accent);
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.footer-connect a:hover span {
+  transform: translate(3px, -3px);
+}
+
+/* =====================================
+   BOTTOM FOOTER
+===================================== */
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  padding-top: 22px;
+  border-top: 1px solid var(--border-color);
+}
+
+.footer-bottom p {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+/* =====================================
+   BACK TO TOP
+===================================== */
+
+.back-to-top {
+  background: transparent;
+  border: none;
+
+  color: var(--text-secondary);
+  font-size: 12px;
+
+  cursor: pointer;
+
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.back-to-top:hover {
+  color: var(--accent);
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1.3fr 1fr;
+    gap: 40px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 700px) {
+  .footer-section {
+    padding-top: 55px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 25px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 450px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .footer-brand {
+    grid-column: auto;
+  }
+
+  .footer-logo img {
+    width: 135px;
+    height: 60px;
+  }
+
+  .footer-bottom {
+    gap: 15px;
+  }
+
+  .footer-bottom p {
+    line-height: 1.7;
+  }
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-logo,
+  .footer-socials a,
+  .footer-links a,
+  .footer-connect a,
+  .footer-connect a span,
+  .back-to-top {
+    transition: none;
+  }
+
+  .footer-logo:hover,
+  .footer-socials a:hover,
+  .footer-links a:hover,
+  .footer-connect a:hover,
+  .back-to-top:hover {
+    transform: none;
+  }
+}
