@@ -39,7 +39,7 @@ const Home = () => {
                         </a>
 
                         <a
-                            href="/Data_Analyst_Resume.pdf"
+                            href="/Dileep_Kumar_Shah_Data_Analyst_Resume.pdf"
                             className="btn-outline"
                             download="Dileep_Kumar_Shah_Data_Analyst_Resume.pdf"
                         >
@@ -47,7 +47,7 @@ const Home = () => {
                         </a>
 
                         <a
-                            href="/Full_Stack_Developer_Resume.pdf"
+                            href="/Dileep_Kumar_Shah_Full_Stack_Developer_Resume.pdf"
                             className="btn-outline"
                             download="Dileep_Kumar_Shah_Full_Stack_Developer_Resume.pdf"
                         >
